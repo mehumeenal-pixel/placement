@@ -1,0 +1,7 @@
+package zoho;
+
+class Magizhchi
+{
+
+    
+}
